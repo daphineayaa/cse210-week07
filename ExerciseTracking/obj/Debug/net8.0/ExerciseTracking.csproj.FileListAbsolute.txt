@@ -7,7 +7,6 @@ C:\Users\y\OneDrive\Documents\cse210\week07\ExerciseTracking\obj\Debug\net8.0\Ex
 C:\Users\y\OneDrive\Documents\cse210\week07\ExerciseTracking\obj\Debug\net8.0\ExerciseTracking.AssemblyInfoInputs.cache
 C:\Users\y\OneDrive\Documents\cse210\week07\ExerciseTracking\obj\Debug\net8.0\ExerciseTracking.AssemblyInfo.cs
 C:\Users\y\OneDrive\Documents\cse210\week07\ExerciseTracking\obj\Debug\net8.0\ExerciseTracking.csproj.CoreCompileInputs.cache
-C:\Users\y\OneDrive\Documents\cse210\week07\ExerciseTracking\obj\Debug\net8.0\ExerciseTracking.sourcelink.json
 C:\Users\y\OneDrive\Documents\cse210\week07\ExerciseTracking\obj\Debug\net8.0\ExerciseTracking.dll
 C:\Users\y\OneDrive\Documents\cse210\week07\ExerciseTracking\obj\Debug\net8.0\refint\ExerciseTracking.dll
 C:\Users\y\OneDrive\Documents\cse210\week07\ExerciseTracking\obj\Debug\net8.0\ExerciseTracking.pdb
